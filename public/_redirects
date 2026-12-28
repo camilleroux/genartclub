@@ -10,6 +10,10 @@
 /feed                    /                    301
 /feed/                   /                    301
 /wp-sitemap.xml          /sitemap-index.xml   301
+
+# An artist page renamed at the request of the artist.
+/artists/infinity        /artists/alex-bierman 301
+
 /footer/*                /                    301
 /wp-sitemap-*            /sitemap-index.xml   301
 
